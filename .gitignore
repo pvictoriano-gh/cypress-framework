@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Claude Code — personal/local overrides (settings.json IS committed)
+.claude
+CLAUDE.md
+
+# Secrets / env files  (commit *.env.example templates instead)
+cypress/env
+*.env
+.env.*
+!*.env.example
+
+# Cypress artifacts
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+cypress/test-results/
+cypress/visual-regression-diff/
+
+# TypeScript build cache
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+Thumbs.db

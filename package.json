@@ -1,0 +1,22 @@
+{
+  "name": "cypress-framework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "cypress-test": "cypress open --config-file cypress/configs/test.config.ts --e2e --browser chrome",
+    "spec-test": "cypress run --config-file cypress/configs/test.config.ts --e2e --browser chrome --spec"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/cypress-dotenv": "^3.0.0",
+    "cypress": "^15.17.0",
+    "cypress-dotenv": "^3.0.1",
+    "cypress-fill-command": "^1.0.2",
+    "dotenv": "^17.4.2",
+    "typescript": "^6.0.3"
+  }
+}

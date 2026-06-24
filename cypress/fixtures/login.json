@@ -1,0 +1,22 @@
+{
+  "invalidLoginTestCases": [
+    {
+      "scenario": "wrong username and wrong password",
+      "username": "wrong-username",
+      "password": "wrong-password",
+      "message": "Epic sadface: Username and password do not match any user in this service"
+    },
+    {
+      "scenario": "blank username and wrong password",
+      "username": "",
+      "password": "wrong-password",
+      "message": "Epic sadface: Username is required"
+    },
+    {
+      "scenario": "wrong username and blank password",
+      "username": "wrong-username",
+      "password": "",
+      "message": "Epic sadface: Password is required"
+    }
+  ]
+}
